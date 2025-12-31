@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+venv/
+env/
+.vscode/
+node_modules/
+dist/
+build/
+*.log
+.DS_Store
+faiss_index/

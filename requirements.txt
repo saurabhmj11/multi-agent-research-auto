@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langchain
+langgraph
+langchain-ollama
+langchain-community
+faiss-cpu
+python-dotenv
+pydantic
+httpx
+beautifulsoup4
+pypdf
+tiktoken
+duckduckgo-search
